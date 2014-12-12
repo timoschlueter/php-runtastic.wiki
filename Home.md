@@ -4,7 +4,7 @@ To get rid of the dirty DOM-Parsing in the current version of "php-runtastic" i 
 Here are some details for anyone interested.
 
 ## Login
-To login to the Runtastic backend, you have to login first. It can be done by sending a uncompressed JSON string via POST request.
+To receive data from the apps backend, you have to login first. It can be done by sending a uncompressed JSON string via POST request.
 
 `URI: https://appws.runtastic.com/webapps/services/auth/login`
 
