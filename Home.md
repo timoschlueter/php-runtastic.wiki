@@ -26,6 +26,7 @@ To receive data from the apps' backend, you have to login first. It can be done 
 The mandatory Request-Header Attributes are:
 
 (Note: Content-Length and X-Date have to be generated at runtime)
+
 (Note 2: X-Auth-Token depends on X-Date - so it also have to be generated)
 
 >Host:               appws.runtastic.com  
